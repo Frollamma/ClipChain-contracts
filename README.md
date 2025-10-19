@@ -1,4 +1,6 @@
-# 🏗 Scaffold-ETH 2
+# CCT ClipChain Token
+
+Deployed on https://sepolia.basescan.org/address/0x7a4085a9b5272c7b56a81b18de6153a8398c84d8
 
 <h4 align="center">
   <a href="https://docs.scaffoldeth.io">Documentation</a> |
